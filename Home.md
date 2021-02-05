@@ -1,26 +1,51 @@
+# User Stories
+### Olika användare
+Som användare vill jag kunna logga in och se mina egna uppgifter så att jag inte jobbar på någon annas uppgifter
+
+### Generell Översikt
 Som användare vill jag ha en planeringsapp för att kunna ha översikt över mina uppgifter för att jag ska kunna ha bättre koll på vad jag gör under en arbetsdag
-Som användare vill jag ha en planeringsapp som kan skicka ut notiser/påminelser för att inte missa viktiga deadlines 
 
-Som användare vill kunna lista upp mina uppgifter i ett bra format så att jag kan göra i bra ordning
+###Flera Vyer
+Som användare vill jag kunna kunna see mina uppgifter i månadvy,veckovy dagsvy för att få bättre översikt.
 
-Som användare vill jag kunna hightlight:a mina uppgifter så att jag kan fokusera på ett produktivt sätt
+### Kalender
+Som användare vill jag kunna se en kalender där mina uppgifter ligger under de dagar som de markerats för
 
+### Lägga till kategorier
+Som en användare vill jag kunna skapa kategorier så att jag kan samla uppgifter som har med varandra att göra
 
-# User story mapping-processen
+### Lägga till uppgift
+Som en användare vill jag kunna lista upp uppgifter så att jag kan se alla mina uppgifter
 
-Steg 1: Rama in problemet
-Steg 2: Bredd (Skapa en berättelse)
-Steg 3: Djup (Utforska användare och steg)
-Steg 4: Skär ut en strategi
+### Mallar
+Som användare vill jag kunna ha färdiga mallar för uppgifterna så att jag snabbt kan lägga till återkommande uppgifter
 
+### Påminelser
+Som användare vill jag ha en planeringsapp som kan skicka ut notiser/påminelser för att inte missa viktiga deadlines
 
-Varför bygger vi lösningen?    
-På grund av de rådande omständigheterna är det många som behöver hjälp med att strukturera 
+### Highlighting
+Som användare vill jag markera vissa specifika uppgifter som viktigare än andra för att lättare fokusera på just de uppgifterna
 
+### Avsluta en uppgift
+Som användare vill jag kunna avsluta en uppgift och se den i en spalt med färdiga uppgifter
 
+## Sprint 1
+### Olika användare
+Som användare vill jag kunna logga in och se mina egna uppgifter så att jag inte jobbar på någon annas uppgifter
 
- Vad vill vi uppnå?     
-Vad har lösningen för kunder och användare?     
-Vad kan vi kortfattat säga om varje typ av kund eller användare?    
- Vilka fördelar ger produkten?    
- Vilka problem löser produkten?
+### Generell Översikt
+Som användare vill jag ha en planeringsapp för att kunna ha översikt över mina uppgifter för att jag ska kunna ha bättre koll på vad jag gör under en arbetsdag
+
+### Kalender
+Som användare vill jag kunna se en kalender där mina uppgifter ligger under de dagar som de markerats för
+
+### Lägga till uppgift
+Som en användare vill jag kunna lista upp uppgifter så att jag kan se alla mina uppgifter
+
+### Highlighting
+Som användare vill jag markera vissa specifika uppgifter som viktigare än andra för att lättare fokusera på just de uppgifterna
+
+### Avsluta en uppgift
+Som användare vill jag kunna avsluta en uppgift och se den i en spalt med färdiga uppgifter
+
+## Sprint 2
