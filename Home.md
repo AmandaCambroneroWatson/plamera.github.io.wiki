@@ -30,6 +30,9 @@ Som användare vill jag markera vissa specifika uppgifter som viktigare än andr
 ### Avsluta en uppgift
 Som användare vill jag kunna avsluta en uppgift och se den i en spalt med färdiga uppgifter
 
+### Belöningssystem
+Som användare vill jag kunna samla poäng i appen så att jag känner mig motiverad att slutföra mina aktiviteter.
+
 ## Sprint 1
 ### Olika användare
 Som användare vill jag kunna logga in och se mina egna uppgifter så att jag inte jobbar på någon annas uppgifter
