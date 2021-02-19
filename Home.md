@@ -53,3 +53,29 @@ Som användare vill jag markera vissa specifika uppgifter som viktigare än andr
 Som användare vill jag kunna avsluta en uppgift och se den i en spalt med färdiga uppgifter
 
 ## Sprint 2
+
+### Generell Översikt 
+
+Som användare vill jag ha en planeringsapp för att kunna ha översikt över mina uppgifter för att jag ska kunna ha bättre koll på vad jag gör under en arbetsdag 
+
+### Kalender 
+
+Som användare vill jag kunna se en kalender där mina uppgifter ligger under de dagar som de markerats för  
+
+ 
+
+### Flera Vyer 
+
+Som användare vill jag kunna kunna see mina uppgifter i månadvy,veckovy dagsvy för att få bättre översikt. 
+
+### Highlighting 
+
+Som användare vill jag markera vissa specifika uppgifter som viktigare än andra för att lättare fokusera på just de uppgifterna 
+
+### Avsluta en uppgift 
+
+Som användare vill jag kunna avsluta en uppgift och se den i en spalt med färdiga uppgifter 
+
+### Mallar 
+
+Som användare vill jag kunna ha färdiga mallar för uppgifterna så att jag snabbt kan lägga till återkommande uppgifter 
