@@ -58,15 +58,14 @@ Som användare vill jag kunna avsluta en uppgift och se den i en spalt med färd
 
 Som användare vill jag ha en planeringsapp för att kunna ha översikt över mina uppgifter för att jag ska kunna ha bättre koll på vad jag gör under en arbetsdag 
 
-_Kalender _
+_Kalender_
 
 _Som användare vill jag kunna se en kalender där mina uppgifter ligger under de dagar som de markerats för_  
 
  
 
-__Flera Vyer __
-
-__Som användare vill jag kunna kunna se mina uppgifter i månadvy,veckovy dagsvy för att få bättre översikt.__ 
+_Flera Vyer_
+_Som användare vill jag kunna kunna se mina uppgifter i månadvy,veckovy dagsvy för att få bättre översikt._
 
 ### Highlighting 
 
